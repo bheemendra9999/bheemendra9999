@@ -26,6 +26,6 @@ Built an interactive dashboard to analyze customer behavior, product performance
 
 ## Connect With Me
 
-LinkedIn: [Your LinkedIn URL]
+LinkedIn: https://www.linkedin.com/in/bheemendra-srikumar/
 
-Email: [Your Email]
+Email: bheemendrasrikumar@gmail.com
