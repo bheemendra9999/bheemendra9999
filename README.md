@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Bheemendra Srikumar Meka 👋
 
-<!--
-**bheemendra9999/bheemendra9999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst passionate about transforming raw data into actionable business insights.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- SQL
+- Python
+- Pandas
+- Power BI
+- Excel
+- Data Visualization
+- Data Cleaning
+- Exploratory Data Analysis (EDA)
+
+## Featured Projects
+
+### HR Attrition Intelligence Dashboard
+Analyzed employee attrition patterns using Python, SQL, and Power BI to identify key workforce retention factors.
+
+### E-Commerce Sales Intelligence Dashboard
+Analyzed 51,000+ retail transactions to uncover sales trends, customer behavior, and profitability insights.
+
+### CustomerDNA Analytics Dashboard
+Built an interactive dashboard to analyze customer behavior, product performance, and revenue patterns.
+
+## Connect With Me
+
+LinkedIn: [Your LinkedIn URL]
+
+Email: [Your Email]
